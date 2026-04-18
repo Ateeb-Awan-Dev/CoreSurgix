@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0f172a"/>
+      <stop offset="0.35" stop-color="#1e1b4b"/>
+      <stop offset="0.7" stop-color="#0c4a6e"/>
+      <stop offset="1" stop-color="#312e81"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="120" y1="120" x2="520" y2="480" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6366f1"/>
+      <stop offset="0.45" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#a855f7"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="980" cy="140" r="220" fill="#6366f1" fill-opacity="0.12"/>
+  <circle cx="200" cy="520" r="180" fill="#22d3ee" fill-opacity="0.08"/>
+  <rect x="88" y="178" width="104" height="104" rx="28" fill="url(#accent)"/>
+  <path d="M118 232c0-12 8-20 20-20 7 0 13 3 16 8l-8 6c-2-3-5-5-9-5-7 0-11 5-11 12s4 12 11 12c4 0 8-2 10-6l8 6c-4 7-11 11-19 11-14 0-24-9-24-24z" fill="#fff" fill-opacity=".95"/>
+  <path d="M178 218l16 24-16 24" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-opacity=".95"/>
+  <text x="230" y="275" font-family="system-ui, Segoe UI, sans-serif" font-size="72" font-weight="800" fill="#f8fafc">CoreSurgix</text>
+  <text x="230" y="360" font-family="system-ui, Segoe UI, sans-serif" font-size="32" font-weight="500" fill="#94a3b8">Perioperative intelligence for modern surgical programs</text>
+  <text x="88" y="520" font-family="system-ui, Segoe UI, sans-serif" font-size="22" fill="#64748b">coresurgix.com</text>
+</svg>
